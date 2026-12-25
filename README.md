@@ -18,7 +18,7 @@ Carica la cartella così com'è su un hosting statico (Netlify, Cloudflare Pages
 
 ## Sicurezza e privacy
 
-- Nessuna chiave API, nessun backend, nessuno script: non ci sono segreti da nascondere.
+- Nessuna chiave API, nessun backend; l'unico script è `app.js` (scorrimento fluido del menu), locale e senza raccolta dati.
 - Nessun cookie, nessun tracker, nessuna risorsa esterna: per questo niente banner cookie.
 - CSP in ogni pagina + header in `_headers` (anti-clickjacking, nosniff, referrer).
 
