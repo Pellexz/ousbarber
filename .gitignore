@@ -1,0 +1,10 @@
+# Strumenti e file locali, non fanno parte del sito
+tools/
+uploads/
+.opencode/
+AGENTS.md
+opencode.json
+ponytail-opencode.json.example
+
+# Video originali di TikTok (le foto in galleria restano)
+foto/*.mp4
