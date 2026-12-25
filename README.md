@@ -14,7 +14,7 @@ Nome Ousbarber, telefono/WhatsApp +39 328 823 1638, email rikawiousama73@gmail.c
 ## Pubblicazione
 
 Carica la cartella così com'è su un hosting statico (Netlify, Cloudflare Pages, GitHub Pages).
-`_headers` imposta gli header di sicurezza su Netlify/Cloudflare Pages; su altri hosting configura gli stessi header dal pannello (o non usare `_headers`).
+`_headers` imposta gli header di sicurezza su Netlify/Cloudflare Pages; `vercel.json` fa lo stesso su Vercel. Su altri hosting configurali dal pannello.
 
 ## Sicurezza e privacy
 
