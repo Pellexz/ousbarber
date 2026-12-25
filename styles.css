@@ -153,6 +153,33 @@ a { color: inherit; }
   color: #86868b;
 }
 
+/* Animazioni leggere (solo CSS) */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+.hero > * {
+  animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hero > :nth-child(2) { animation-delay: 0.1s; }
+.hero > :nth-child(3) { animation-delay: 0.2s; }
+.hero > :nth-child(4) { animation-delay: 0.3s; }
+.hero > :nth-child(5) { animation-delay: 0.4s; }
+
+/* Comparsa morbida allo scroll, dove il browser supporta le scroll-driven animations */
+@supports (animation-timeline: view()) {
+  .band .wrap > *:not(.gallery),
+  .gallery img {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 25%;
+  }
+}
+
 /* Sections */
 section { scroll-margin-top: 52px; }
 .band { padding: clamp(4.5rem, 9vw, 8rem) 0; }
@@ -319,5 +346,5 @@ footer a:hover { text-decoration: underline; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
 }
