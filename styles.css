@@ -345,6 +345,6 @@ footer a:hover { text-decoration: underline; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  /* Lo scorrimento fluido del menu resta attivo anche con "riduci movimento" */
   *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
 }
