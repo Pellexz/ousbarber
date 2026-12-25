@@ -8,3 +8,6 @@ ponytail-opencode.json.example
 
 # Video originali di TikTok (le foto in galleria restano)
 foto/*.mp4
+
+.vercel
+.env*
